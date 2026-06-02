@@ -1,0 +1,12 @@
+services:
+  postgres_datalens:
+    image: postgres
+    container_name: datalens_pg
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: martinc13
+      POSTGRES_DB: datalens_db
+    ports:
+      - '5432:5432'
+    restart: always     
+    

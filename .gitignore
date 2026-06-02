@@ -1,0 +1,11 @@
+# Datos
+data/
+*.csv
+*.parquet
+
+# Entornos virtuales y cache
+.venv/
+__pycache__/
+
+# Credenciales
+.env
